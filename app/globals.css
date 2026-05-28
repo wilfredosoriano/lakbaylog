@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --background: #071318;
+  --surface: #101f26;
+  --surface-elevated: #162a33;
+  --surface-soft: #1d3540;
+  --border: #24414a;
+  --text: #f2f7f5;
+  --muted: #94a7aa;
+  --primary: #2fce7a;
+  --primary-dark: #159957;
+  --teal: #20c6b7;
+  --yellow: #f7b731;
+  --orange: #f97316;
+  --red: #ef4444;
+  --purple: #a855f7;
+}
+
+@theme inline {
+  --color-app: var(--background);
+  --color-card: var(--surface);
+  --color-card-elevated: var(--surface-elevated);
+  --color-card-soft: var(--surface-soft);
+  --color-border-soft: var(--border);
+  --color-brand: var(--primary);
+  --color-brand-dark: var(--primary-dark);
+  --color-muted-copy: var(--muted);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at 50% -12%, rgba(32, 198, 183, 0.18), transparent 34rem),
+    linear-gradient(180deg, #071318 0%, #0a171d 48%, #071318 100%);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom) + 0.75rem);
+}
+
+.screen {
+  min-height: 100dvh;
+  padding: calc(env(safe-area-inset-top) + 1rem) 1rem calc(env(safe-area-inset-bottom) + 6.75rem);
+}
+
+.card {
+  border: 1px solid rgba(148, 167, 170, 0.16);
+  background: linear-gradient(145deg, rgba(22, 42, 51, 0.95), rgba(12, 28, 35, 0.94));
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.22);
+  border-radius: 1.35rem;
+}
+
+.button-primary {
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  font-weight: 800;
+  min-height: 3rem;
+  padding: 0 1.1rem;
+}
+
+.field {
+  width: 100%;
+  min-height: 3rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(148, 167, 170, 0.16);
+  background: rgba(16, 31, 38, 0.9);
+  color: var(--text);
+  padding: 0.8rem 0.95rem;
+  outline: none;
+}
+
+.field:focus {
+  border-color: rgba(47, 206, 122, 0.7);
+}

@@ -1,0 +1,19 @@
+{
+  "name": "LakbayLog",
+  "short_name": "LakbayLog",
+  "description": "Offline-first travel itinerary and road trip tracker.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071318",
+  "theme_color": "#0f2a2e",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
